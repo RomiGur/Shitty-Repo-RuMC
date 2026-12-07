@@ -22008,5 +22008,34 @@ Entries:
     message: Броня биозащиты синтетиков понерфлена. Значения приведены к MOPP
   id: 1299
   url: https://github.com/flex5hybrid/RussianCM/pull/674
+- author: Rotorino
+  time: '2026-12-07T11:10:42Z'
+  changes:
+  - type: Add
+    message: Добавлен синтетик Даниэль с собственной внешностью, формой и набором
+      голосовых реплик.
+  - type: Admin
+    message: Даниэль доступен для создания администраторами.
+  id: 1300
+  url: https://github.com/flex5hybrid/RussianCM/pull/679
+- author: RomiGur
+  time: '2026-12-07T16:20:44Z'
+  changes:
+  - type: Remove
+    message: Удалены специализации отрядов
+  - type: Remove
+    message: Ящик бангалоров для пусковой M4332 больше нельзя напечатать в фабрикаторе
+      десантного корабля(временное изменение; ожидаем балансировку со стороны CMU)
+  - type: Tweak
+    message: Жилет SAS теперь замедляет на 15% вместо 5%
+  id: 1301
+  url: https://github.com/flex5hybrid/RussianCM/pull/681
+- author: ArturUr1
+  time: '2026-12-07T19:37:11Z'
+  changes:
+  - type: Remove
+    message: Био-сьюты МК-1 удалены из лодаута синтетиков
+  id: 1302
+  url: https://github.com/flex5hybrid/RussianCM/pull/683
 Name: CMU
 Order: -1
